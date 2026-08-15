@@ -84,6 +84,6 @@ The model uses the **Superstore.csv** dataset containing sales and business-rela
 
 ## 👨‍💻 Project
 
-Part of the **SIH Projects** repository.
-
-**Model Type:** ANN Binary Classification
+```colab link
+https://colab.research.google.com/drive/1JnY3WszNcOnJyW3zWW8gJxjx8K71dv60?usp=sharing
+```
